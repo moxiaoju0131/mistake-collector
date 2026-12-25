@@ -43,13 +43,13 @@
 Windows PowerShell 示例（不用 git 也可以直接下载 ZIP 解压到对应目录）：
 
 ```powershell
-git clone https://github.com/<你的用户名>/mistake-collector.git "$env:USERPROFILE\.workbuddy\skills\mistake-collector"
+git clone https://github.com/moxiaoju0131/mistake-collector.git "$env:USERPROFILE\.workbuddy\skills\mistake-collector"
 ```
 
 macOS / Linux：
 
 ```bash
-git clone https://github.com/<你的用户名>/mistake-collector.git ~/.claude/skills/mistake-collector
+git clone https://github.com/moxiaoju0131/mistake-collector.git ~/.claude/skills/mistake-collector
 ```
 
 装完**新开一个对话窗口**（让客户端重新扫描技能），先发一张错题照片试试。
