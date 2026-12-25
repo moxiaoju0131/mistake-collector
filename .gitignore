@@ -1,0 +1,7 @@
+# 个人错题数据绝不入库
+data/
+images/
+错题桌面.html
+*.pyc
+__pycache__/
+.DS_Store
